@@ -1,7 +1,7 @@
 # 🤝 Sistem Informasi Kerja Sama Kampus–DUDIKA (WD4)
 ### *Smart Collaboration Lifecycle Management System*
 **Politeknik Negeri Manado (POLIMDO)**
-kerjasamapolimdo.org
+https://kerjasamapolimdo.org
 
 ---
 
